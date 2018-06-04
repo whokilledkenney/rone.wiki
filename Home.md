@@ -11,5 +11,5 @@ This wiki will serve as your "textbook" for this class: it contains all of the i
 
 All of these text materials are free to access online. 
 
-* (Grolemund & Wickham "R for Data Science")[http://r4ds.had.co.nz/]
-* (Wickham "Advanced R")[http://adv-r.had.co.nz/Introduction.html]
+* [Grolemund & Wickham "R for Data Science"](http://r4ds.had.co.nz/)
+* [Wickham "Advanced R"](http://adv-r.had.co.nz/Introduction.html)
