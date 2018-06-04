@@ -4,4 +4,4 @@ This wiki will serve as your "textbook" for this class: it contains all of the i
 
 ## Class Session Materials
 
-* [Lecture 1](https://github.com/whokilledkenney/rone/wiki/Lecture-1)
+* [Lecture 1, Monday](https://github.com/whokilledkenney/rone/wiki/Lecture-1)
